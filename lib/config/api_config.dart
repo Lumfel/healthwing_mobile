@@ -65,6 +65,7 @@ class ApiConfig {
       wsOrigin: wsOrigin,
       requestTimeout: requestTimeout,
     );
+    validateEndpointSecurity(_current);
   }
 
   /// Resets the global configuration back to default emulator values.

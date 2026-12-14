@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'config/api_config.dart';
 import 'models/models.dart';
 import 'screens/screens.dart';
 import 'services/services.dart';
